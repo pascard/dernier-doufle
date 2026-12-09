@@ -5,7 +5,7 @@
   "main": "bin/planinfo.js",
   "bin": { "planinfo": "bin/planinfo.js" },
   "scripts": {
-    "test": "node --test test/"
+    "test": "node --test"
   },
   "author": "Équipe Dernier Souffle",
   "license": "MIT"
