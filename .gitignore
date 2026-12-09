@@ -1,0 +1,5 @@
+node_modules/
+sortie/
+*.svg
+*.ics
+.DS_Store

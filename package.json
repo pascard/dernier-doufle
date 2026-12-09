@@ -1,0 +1,12 @@
+{
+  "name": "dernier-souffle",
+  "version": "1.0.0",
+  "description": "Traitement des plannings PlanInfo pour Adom : conflits, visualisations et iCalendar",
+  "main": "bin/planinfo.js",
+  "bin": { "planinfo": "bin/planinfo.js" },
+  "scripts": {
+    "test": "node --test test/"
+  },
+  "author": "Équipe Dernier Souffle",
+  "license": "MIT"
+}
